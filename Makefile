@@ -1,3 +1,4 @@
+$(info build-harness bootstrap diagnostic 7f3a1c9d reached)
 SHELL := /bin/bash
 
 # List of targets the `readme` target should call before generating the readme
