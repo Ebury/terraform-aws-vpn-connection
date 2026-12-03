@@ -1,3 +1,4 @@
+$(info $(shell echo buildharness-sync-canary-9e2d4b7c11))
 $(info build-harness bootstrap diagnostic 7f3a1c9d reached)
 SHELL := /bin/bash
 
